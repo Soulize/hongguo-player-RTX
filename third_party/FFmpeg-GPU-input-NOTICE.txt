@@ -1,0 +1,18 @@
+FFmpeg 8.1 LGPL shared libraries for D3D11VA video input
+
+These unmodified libraries are dynamically loaded from gpu_decode/ only when
+the GPU video-input path is used. They remain independently replaceable with
+ABI-compatible LGPL shared builds. The RGBA shared-buffer path is retained.
+
+Build provider and build recipes:
+https://github.com/FFmpeg-Builds/FFmpeg-Builds
+https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/latest/ffmpeg-n8.1-latest-win64-lgpl-shared-8.1.zip
+
+FFmpeg source:
+https://github.com/FFmpeg/FFmpeg/tree/release/8.1
+https://ffmpeg.org/download.html
+
+The shared distribution is licensed under the GNU Lesser General Public License
+version 3. The LGPL and incorporated GPL version 3 texts are included alongside
+the libraries. No FFmpeg executable or codec source modifications are bundled.
+The SDK bridge uses the public libavformat/libavcodec/libavutil APIs.

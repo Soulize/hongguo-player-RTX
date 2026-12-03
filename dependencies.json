@@ -1,0 +1,66 @@
+{
+  "url": "https://github.com/Soulize/hongguo-player-plugin/releases/download/runtime-deps-v1/hongguo-plugin-runtimes-v1.zip",
+  "sha256": "794a3cad311291fa6f624930da5aa40a0814a34f2e4a93029a08cf331d0094e9",
+  "runtime_dlls": {
+    "libxell.dll": {
+      "bytes": 415368,
+      "sha256": "d2030dcd694fda8f2ec7e044b13e6db8f0b56d4ba9113a5efad334e3f3ded8c7"
+    },
+    "libxess_fg.dll": {
+      "bytes": 22957432,
+      "sha256": "ec5e0c65e075570c6ede72618bb666d0be0c2e10b2ea9762c0fe8cb8e375ab27"
+    },
+    "nvngx_dlssnr.dll": {
+      "bytes": 276162560,
+      "sha256": "a8a237a967469c455a84654932b513ab656fbaa1e0c44504b1e1bf0890f902b8"
+    },
+    "nvngx_truehdr.dll": {
+      "bytes": 9762344,
+      "sha256": "3cad9a0721cd75bbe43226b272f1f742ede7ae331965d28917ea3398bb28762a"
+    },
+    "nvngx_vsr.dll": {
+      "bytes": 45173872,
+      "sha256": "dcd47a599d3ec250ca4f9c70e14cd7475e2fefb7f1c3dc81a0ca6490b32a1458"
+    },
+    "gpu_decode/avcodec-62.dll": {
+      "bytes": 93854720,
+      "sha256": "1b1accc4d83fc02ee295f9d18cb955e5b66d69e52968cb38f91571a6a0de144c"
+    },
+    "gpu_decode/avformat-62.dll": {
+      "bytes": 19936256,
+      "sha256": "8719e1319fc45f140493b5d0c7a99da1b34a15c5e6d0e6a7442d3a71479e2771"
+    },
+    "gpu_decode/avutil-60.dll": {
+      "bytes": 3025920,
+      "sha256": "c3ceed7a0a889e884b3f51d3dd1595c780b4ebc40684467c90990ce20929f4dc"
+    },
+    "gpu_decode/swresample-6.dll": {
+      "bytes": 749568,
+      "sha256": "4dc093fe1881ee9ad570dda7f73f9f510cb8b3aace0a8439841ee59875d1ff7f"
+    },
+    "nvfg/cudart64_12.dll": {
+      "bytes": 584304,
+      "sha256": "663b5fe65aa6c654b8b085a879f49deb19f2cb033b8f2ff8dffd06cdefe0d1db"
+    },
+    "nvfg/NVCVImage.dll": {
+      "bytes": 2694256,
+      "sha256": "689a64586c804468127647b7ed24acc36a9a9780502ffe95ad11aa4fe3286a39"
+    },
+    "nvfg/nvngxruntime.dll": {
+      "bytes": 83568,
+      "sha256": "d2dbd1993000a2eed2c7ad8cd417ffc738ea180003daacf190e737121869d637"
+    },
+    "nvfg/nvVFXVideoFrameGeneration.dll": {
+      "bytes": 207321712,
+      "sha256": "270cf4fff9329908f9770d306cb51b910ee04323af5520cd02a98a2e22aba795"
+    },
+    "nvfg/NVVideoEffects.dll": {
+      "bytes": 104560,
+      "sha256": "c6b042fc57bdb6bea88c9c52cb951582377d3f1643acf52a52d197195a1ea8f4"
+    }
+  },
+  "ngx_ref": "v3.7.20",
+  "cuda_wheel_url": "https://files.pythonhosted.org/packages/59/df/e7c3a360be4f7b93cee39271b792669baeb3846c58a4df6dfcf187a7ffab/nvidia_cuda_runtime_cu12-12.9.79-py3-none-win_amd64.whl",
+  "cuda_wheel_sha256": "8e018af8fa02363876860388bd10ccb89eb9ab8fb0aa749aaf58430a9f7c4891",
+  "webview2_version": "1.0.4258.31"
+}

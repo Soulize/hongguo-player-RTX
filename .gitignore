@@ -1,0 +1,13 @@
+/build/
+/dist/
+/node_modules/
+__pycache__/
+*.pyc
+*.exe
+*.dll
+*.pdb
+*.obj
+*.lib
+*.exp
+*.log
+.env

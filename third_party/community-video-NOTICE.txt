@@ -1,0 +1,27 @@
+Community video processing references
+
+The source shader generator tools/Generate-FidelityFXOpticalFlowShaders.ps1
+is from SAOG0721/Magpie, commit 819ac7b62e034b78790b1fd4b749492b44230419.
+It is kept as a build tool under the Magpie project's GPL-3.0 terms.
+
+Veyra-NRVideo: https://github.com/Likely7/Veyra-NRVideo
+Reference commit: bc59d457ce0b87141f3db2ebafb0f4812b1cea39
+License: GNU General Public License, version 3.
+The NR resolution cap, guided residual composite and one-frame inference-reuse
+design in native/nr_performance.cpp/.h is adapted from Veyra's NrDownsample,
+NrResidualComposite, NrReuseCompose, NrReuseWarp and NrReuseScheduler paths.
+The changes integrate D3D11 GPU passes, shared source flow, motion scaling and
+two-step displacement chaining with the existing direct Feature 18 bridge.
+See Community-video-GPL-3.0.txt for the license text.
+
+XeSS multi-frame compatibility instruction locations were identified from
+Veyra XessMfgUnlock and OptiScaler XeFGUnlock, reference commit
+70676c5f037c8c26f1ec355b250a72303cd268da:
+https://github.com/optiscaler/OptiScaler
+The independent compatibility helper checks the exact provider identity and
+expected instructions, applies a transactional mapped-image-only update and
+restores it when that session ends. Intel DLL files remain unchanged.
+The Intel SDK license is supplied separately as Intel-XeSS-LICENSE.txt.
+
+NVIDIA, Intel and AMD SDK runtimes and the original hongguo executable are
+separate third-party components with their own license terms.
